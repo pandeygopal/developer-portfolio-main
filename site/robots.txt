@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gopalpandeyportfolio.netlify.app/sitemap.xml
